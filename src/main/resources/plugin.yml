@@ -1,0 +1,18 @@
+name: DimensionBlocker
+version: 1.0.0
+main: dev.fridaysmp.dimensionblocker.DimensionBlocker
+api-version: '1.21'
+author: Friday SMP
+description: Configurable dimension entry protection for Friday SMP.
+commands:
+  dimensionblocker:
+    description: Reload DimensionBlocker configuration.
+    usage: /dimensionblocker reload
+    aliases: [dblock, db]
+permissions:
+  dimensionblocker.admin:
+    description: Allows reloading DimensionBlocker.
+    default: op
+  dimensionblocker.bypass:
+    description: Allows entering configured blocked dimensions.
+    default: op
