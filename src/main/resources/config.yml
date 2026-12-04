@@ -1,0 +1,18 @@
+# Friday SMP - DimensionBlocker
+# By default, nothing is blocked. Add world names or Bukkit world keys below.
+# Examples: world_nether, world_the_end, minecraft:world_nether
+blocked-worlds: []
+
+# Valid values: NORMAL, NETHER, THE_END
+# This also blocks every loaded world with the selected environment.
+blocked-environments: []
+
+# If a player is already inside a blocked world when joining, send them to this world.
+# If empty or unavailable, the plugin will use the first loaded non-blocked world.
+fallback-world: world
+
+messages:
+  blocked: "&cYou cannot enter that dimension."
+  reloaded: "&aDimensionBlocker configuration reloaded."
+  no-permission: "&cYou do not have permission."
+  no-fallback: "&cNo safe destination world is available. Please contact staff."
